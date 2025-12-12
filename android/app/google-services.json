@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "996854113822",
+    "project_id": "mobile7-47dfa",
+    "storage_bucket": "mobile7-47dfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996854113822:android:eb56c3be7d19a02770700f",
+        "android_client_info": {
+          "package_name": "com.example.logrest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGAw5tyEkXwWrOIK79b0at7eqpOXn31bI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996854113822:android:4f0150a5e55b255070700f",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGAw5tyEkXwWrOIK79b0at7eqpOXn31bI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
